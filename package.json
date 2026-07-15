@@ -1,0 +1,16 @@
+{
+  "name": "express-api-lap",
+  "version": "1.0.0",
+  "description": "This is Rest API for LAP project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Kitikon",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
